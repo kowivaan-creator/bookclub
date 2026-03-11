@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Indian Cuisine</title>
+</head>
+<body>
+    <header>
+
+        
+<h1>Indian Cuisine</h1>
+<p><i>Table of Contents:</i></p>
+<i><ul>
+            <li>Different Types of Food in India</li>
+        <li>Punjabi Food</li>
+        <li>South Indian Food</li>
+        <li>Rajisthani Food</li>
+        <li>Famous Street Foods</li>
+        <li>Maharashtrian Food</li>
+        /ul></i>
+      
+    </header>
+    <main>
+      
+      <h2>Different Types of Food in India</h2>
+      <p>India is a big country and has many parts, each part has its own unique food. Another thing is that North India and South India are very different, that diffrence also includes food. Picking what topics to write about was not easy but here we are.</p>
+      
+      <h2>Punjabi Food</h2>
+      <p>Punjab has many diffrent types of food. I myself am from Punjab, there are spicy, sweet, salty, and anything else i missed! Some examples of food from punjab include chana masala, nan, chole kulche, aloo paratha, paneer paratha, gobi paratha, paratha with curd, paratha with butter, halwa poori, bhatoora, falooda, makhni doodh, Amritsari lassi, masala chai, tea, Amritsari kulchas, dahi vada, dahi, khoa, paya, aloo paratha with butter, panjeeri with milk. Just because I put Punjabi foods on here doesnt mean I wont put it in street food!</p>
+      
+      <h2>South Indian Food</h2>
+      <p>We talked about Punjabi food but time to go to the other side of the country and talk about South Indian Food! Some South Indian Foods include Vada, Idly, Sambar, Dosa, Briyani, Rasam, Appam, Pongal, Payasam, Idli Sambar, Chitranna and more. South Indian foods can vary for different parts of South India. For Punjab we were very specific but for this topic we are talking about the entire South side of India! Well it's time for us to move onto the next topic, Rajisthani food!</p>
+    
+      <h2>Rajisthani Food</h2>
+      <p>Rajasthani food is super tasty and spicy! It comes from Rajasthan, a desert state in India, and the food is often very flavorful to help keep people energized. People there eat dishes like dal baati churma, which is made of lentils, wheat balls, and a sweet mix, and gatte ki sabzi, which has yummy gram flour dumplings in a thick sauce. They also love spicy snacks like kachori and mirchi vada. Since there isn't much water, they use lots of spices, dried lentils, and milk to make their dishes tasty and special.</p>
+    
+      <h2>Indian Street Food</h2>
+      <p>Indian street food is super yummy and fun to eat! You can find it on busy streets with lots of people. Some tasty treats are pani puri, which are little crispy balls filled with spicy water, and samosas, which are crunchy and stuffed with potatoes and peas. There is also bhel puri, a mix of puffed rice, veggies, and sauces that’s sweet and spicy. Many people love chaat, a mix of flavors with yogurt, tamarind sauce, and crunchy bits. Indian street food is colorful, exciting, and makes everyone happy!</p>
+    
+      <h2>Maharashtrian Food</h2>
+      <p>Maharashtrian food is delicious and full of different flavors. It comes from Maharashtra, a big state in India, and has spicy, sweet, and tangy tastes. People love to eat poha for breakfast, which is soft, flattened rice mixed with spices, onions, and peanuts. There is also puran poli, a sweet flatbread stuffed with a sugary filling made of lentils and jaggery. Another favorite is vada pav, a spicy potato dumpling in a bun that is perfect for snacking. Many Maharashtrian dishes have coconut, peanuts, and fresh herbs, making each meal special and tasty!</p>
+    
+    </main>
+    <footer>
+      <br>
+      <br>
+      <contact><p>Contact Us at <b>647-879-3487</b> to suggest more article ideas!</p></contact>
+    </footer>
+  <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
